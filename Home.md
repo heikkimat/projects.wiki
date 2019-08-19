@@ -1,3 +1,4 @@
-Welcome to the projects wiki!
+Welcome to my wiki!
 
-Raspberry Pi
+
+[[Raspberry Pi|RaspberryPi]]
