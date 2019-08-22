@@ -10,10 +10,15 @@
 
 > [New Share]
 >     comment = A new share
+
 >     path = /home/pi/share
+
 >     browseable = yes
+
 >     read only = no
+
 >     guest ok = no
+
 >     valid users = pi
 
 Save&exit
