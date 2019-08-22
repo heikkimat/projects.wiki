@@ -8,19 +8,13 @@
 
 `sudo nano /etc/samba/smb.conf`
 
-> [New Share]
-
->     comment = A new share
-> 
->     path = /home/pi/share
-> 
->     browseable = yes
-> 
->     read only = no
-> 
->     guest ok = no
-> 
->     valid users = pi
+    [New Share]
+      comment = A new share
+      path = /home/pi/share
+      browseable = yes
+      read only = no
+      guest ok = no
+      valid users = pi
 
 Save&exit
 
@@ -32,7 +26,7 @@ Save&exit
 
 Open your Windows file browser and navigate to the Network section. You'll see your server listed there, and below that, the share that you just set up.
 
-
+***
 References:
 
 https://www.raspberrypi.org/magpi/samba-file-server/
