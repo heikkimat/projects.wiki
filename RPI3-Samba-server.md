@@ -11,7 +11,6 @@ Installation:
 `sudo nano /etc/samba/smb.conf`
 
 Add
-
     [New Share]
       comment = A new share
       path = /home/pi/share
