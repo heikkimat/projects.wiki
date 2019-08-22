@@ -1,3 +1,4 @@
+Installation:
 1. Download the [CentOs Raspberry Pi image](https://wiki.centos.org/Download)
 1. Write it to a micro-SD card (e.g. Etcher)
 1. Plug in HDMI, ethernet and usb-power
