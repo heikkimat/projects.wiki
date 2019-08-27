@@ -1,1 +1,1 @@
-[[Flask, Postgres & Heroku|Flask, Postgres & Heroku]]
+[[Flask, Postgres, Heroku|Flask, Postgres, Heroku]]
