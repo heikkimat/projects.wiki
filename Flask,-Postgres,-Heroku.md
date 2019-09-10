@@ -24,7 +24,7 @@ Komentorivi:
 
 Asenna Python (Microsoft) extension for VSCode
 
-Valitse Python interpreter -> ctrl+shift+p -> python interpreter -> python 3.7.0 32 bit feedback-app pipenv
+Valitse Python interpreter -> `ctrl+shift+p` -> python interpreter -> python 3.7.0 32 bit feedback-app pipenv
 
 Luo kansiot "templates" ja "static"
 
@@ -36,21 +36,21 @@ Luo taulukko tietokantaan komentorivillä:
 
 python
 
->>> from app import db
+`>>> from app import db`
 
->>> db.create_all()
+`>>> db.create_all()`
 
->>> exit()
+`>>> exit()`
 
 Tarkista tietokannasta onko taulukko luotu.
 
-Serverin käynnitys: python app.py
+Serverin käynnitys: `python app.py`
 
 Anna palaute web-sivun kautta
 
 Tarkista pgadminilla tallentuiko palaute tietokannan feedback-taulukkoon. feedback->View/Edit Data->All Rows
 
-Serverin pysäyttäminen: ctrl-c
+Serverin pysäyttäminen: `ctrl-c`
 
 
 
