@@ -28,6 +28,34 @@ Valitse Python interpreter -> ctrl+shift+p -> python interpreter -> python 3.7.0
 
 Luo kansiot "templates" ja "static"
 
+Kopioi tiedostot style.css, logo,png, index.html, success.html, app.py
+
+Käynnitä pgadmin (sovellus), luo "lexus" -database postgres-tietokantaan. (avaa tietokanta)
+
+Luo taulukko tietokantaan komentorivillä:
+
+python
+
+>>> from app import db
+
+>>> db.create_all()
+
+>>> exit()
+
+Tarkista tietokannasta onko taulukko luotu.
+
+Serverin käynnitys: python app.py
+
+Anna palaute web-sivun kautta
+
+Tarkista pgadminilla tallentuiko palaute tietokannan feedback-taulukkoon. feedback->View/Edit Data->All Rows
+
+Serverin pysäyttäminen: ctrl-c
+
+
+
+
+
 
 ***
 
