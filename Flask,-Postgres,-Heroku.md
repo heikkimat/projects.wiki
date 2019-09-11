@@ -1,10 +1,18 @@
-postgreSQL asennus
+# Esivalmistelut
+
+PostgreSQL asennus
 
 Heroku-tili
 
 VSCode
 
-Komentorivi:
+Git
+
+Heroku CLI
+
+# Kehitysympäristön valmistelu
+
+### VSCoden Komentorivillä:
 
 `cd feedback-app`
 
@@ -26,15 +34,19 @@ Asenna Python (Microsoft) extension for VSCode
 
 Valitse Python interpreter -> `ctrl+shift+p` -> python interpreter -> python 3.7.0 32 bit feedback-app pipenv
 
+# Sovelluksen koodaus
+
 Luo kansiot "templates" ja "static"
 
 Kopioi tiedostot style.css, logo,png, index.html, success.html, app.py
+
+# Tietokanta
 
 Käynnitä pgadmin (sovellus), luo "lexus" -database postgres-tietokantaan. (avaa tietokanta)
 
 Luo taulukko tietokantaan komentorivillä:
 
-python
+`python`
 
 `>>> from app import db`
 
@@ -52,9 +64,49 @@ Tarkista pgadminilla tallentuiko palaute tietokannan feedback-taulukkoon. feedba
 
 Serverin pysäyttäminen: `ctrl-c`
 
+# Git ja Heroku
 
+### VSCoden komentorivillä:
 
+`git init`
 
+`heroku --version` -> näet onko heroku cli asennettu
+
+`heruku create lexuspalaute` (uniikki nimi!)
+
+`heroku addons:create heroku-postgresql:hobby-dev --app lexuspalaute`
+
+`heroku config --app lexuspalaute`
+
+kopioi DATABASE_URL koodiin app.py -> else ... app.config['SQLALCHEMY_DATABASE_URI'] = 'tähän'
+
+muuta `ENV = 'prod'`
+
+`touch Procfile` -> luodaan Procfile tiedoksi Herokulle miten sovellusta ajetaan
+
+Procfile:een kirjoita rivi: web: gunicorn app:app
+
+Luo tiedosto runtime.txt -> kirjoita rivi: python-3.7.2
+
+`pip freeze > requirements.txt` -> requirements.txt tiedosto sisältää tiedot ympäristöstä
+
+`git add . && git commit -m 'Initial deploy'`
+
+`heroku git:remote -a lexuspalaute`
+
+`git push heroku master`
+
+`heroku run python`
+
+`>>> from app import db`
+
+`>>> db.create_all()`
+
+`>>> exit()`
+
+`heroku pg:psql --app lexuspalaute` -> otetaan yhteys herokun tietokantaan (huom path tulee olla kunnossa)
+
+`SELECT * FROM feedback`
 
 
 ***
