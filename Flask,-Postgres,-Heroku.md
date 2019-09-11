@@ -106,9 +106,31 @@ Luo tiedosto runtime.txt -> kirjoita rivi: _python-3.7.2_ -> herokulle tiedoksi
 
 `>>> exit()`
 
-`heroku pg:psql --app lexuspalaute` -> otetaan yhteys herokun tietokantaan (huom path tulee olla kunnossa)
+### Testaus
 
-`SELECT * FROM feedback`
+[sovellus Herokussa](https://lexuspalaute.herokuapp.com/)
+
+Anna palaute
+
+Tarkastele tietokantaa:
+
+> `heroku pg:psql --app lexuspalaute` -> otetaan yhteys herokun tietokantaan (huom path tulee olla kunnossa)
+
+> `SELECT * FROM feedback`
+
+tai 
+
+> avaa Heroku dashboardissa sovellus -> postgresql -> Data Clips -> Tee haku
+
+### GitHub repository
+
+Luo uusi repository GitHubissa
+
+VSCoden komentorivillä:
+
+`git remote add origin https://github.com/heikkimat/lexus_palaute.git`
+
+`git push -u origin master`
 
 
 ***
