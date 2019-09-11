@@ -40,6 +40,8 @@ Luo kansiot "templates" ja "static"
 
 Kopioi tiedostot style.css, logo,png, index.html, success.html, app.py
 
+[Koodit](https://github.com/heikkimat/lexus_palaute/)
+
 # Tietokanta
 
 Käynnitä pgadmin (sovellus), luo "lexus" -database postgres-tietokantaan. (avaa tietokanta)
