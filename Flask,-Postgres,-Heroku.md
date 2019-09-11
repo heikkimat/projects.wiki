@@ -60,7 +60,7 @@ Serverin käynnitys: `python app.py`
 
 Anna palaute web-sivun kautta
 
-Tarkista pgadminilla tallentuiko palaute tietokannan feedback-taulukkoon. feedback->View/Edit Data->All Rows
+Tarkista pgadminilla tallentuiko palaute tietokannan feedback-taulukkoon. _feedback->View/Edit Data->All Rows_
 
 Serverin pysäyttäminen: `ctrl-c`
 
@@ -78,15 +78,15 @@ Serverin pysäyttäminen: `ctrl-c`
 
 `heroku config --app lexuspalaute`
 
-kopioi DATABASE_URL koodiin app.py -> else ... app.config['SQLALCHEMY_DATABASE_URI'] = 'tähän'
+kopioi DATABASE_URL koodiin app.py -> else ... app.config['SQLALCHEMY_DATABASE_URI'] = '_tähän_'
 
-muuta `ENV = 'prod'`
+muuta ENV = '_prod_'
 
 `touch Procfile` -> luodaan Procfile tiedoksi Herokulle miten sovellusta ajetaan
 
-Procfile:een kirjoita rivi: web: gunicorn app:app
+Procfile:een kirjoita rivi: _web: gunicorn app:app_
 
-Luo tiedosto runtime.txt -> kirjoita rivi: python-3.7.2
+Luo tiedosto runtime.txt -> kirjoita rivi: _python-3.7.2_ -> herokulle tiedoksi
 
 `pip freeze > requirements.txt` -> requirements.txt tiedosto sisältää tiedot ympäristöstä
 
