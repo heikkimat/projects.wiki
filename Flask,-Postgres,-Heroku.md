@@ -106,7 +106,7 @@ Luo tiedosto runtime.txt -> kirjoita rivi: _python-3.7.2_ -> herokulle tiedoksi
 
 `>>> exit()`
 
-### Testaus
+# Testaus
 
 [sovellus Herokussa](https://lexuspalaute.herokuapp.com/)
 
@@ -122,11 +122,11 @@ tai
 
 > avaa Heroku dashboardissa sovellus -> postgresql -> Data Clips -> Tee haku
 
-### GitHub repository
+# GitHub repository
 
 Luo uusi repository GitHubissa
 
-VSCoden komentorivillä:
+### VSCoden komentorivillä:
 
 `git remote add origin https://github.com/heikkimat/lexus_palaute.git`
 
@@ -134,6 +134,8 @@ VSCoden komentorivillä:
 
 
 ***
+
+Ref:
 
 [Build & Deploy A Python Web App | Flask, Postgres & Heroku](https://www.youtube.com/watch?v=w25ea_I89iM)
 
