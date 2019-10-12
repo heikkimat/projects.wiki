@@ -12,3 +12,5 @@
 `@app.route("/")`
 
 * Arduino- koodi, joka mittaa ja lähettää sensoridatan serverille
+
+[Koodi](https://github.com/heikkimat/iot_app)
