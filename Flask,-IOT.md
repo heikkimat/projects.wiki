@@ -2,27 +2,13 @@
 
 [REST API With Flask & SQL Alchemy](https://www.youtube.com/watch?v=PTZiDnuC86g)
 
+* Luo tieto(kanta)malli IOT-datalle
+`class TempHum(db.Model):`
+
 * Flask-koodiin REST API käsittelemään sensoridata ja tallentamaan se tietokantaan
-@app.route('/update', methods=['POST'])
-def update():
-   api_key = request.form['api_key']
-   mac = request.form['mac']
-   temp = request.form['temp']
-   temp2 = request.form['temp2']
-   hum = request.form['hum']
-   # check if the api key and mac address are correct
-   if (api_key == 'API_KEY' and mac == 'MAC_ADDRESS'):
-     try:
-       t = datetime.now(timezone('Europe/Helsinki'))
-       new_temp_hum = TempHum(t, temp, temp2, hum)
+`@app.route('/update', methods=['POST'])`
 
-       db.session.add(new_temp_hum)
-       db.session.commit()
-
-       return th_schema.jsonify(new_temp_hum)
-     except: #when temp or hum is not numeric
-       abort(400, 'Check the parameters')
-   else:
-       abort(401, description="Your are not authorized to update db")
 * Flask-koodiin sivu, joka lukee tiedot tietokannasta ja esittää ne web-sivulla
+`@app.route("/")`
+
 * Arduino- koodi, joka mittaa ja lähettää sensoridatan serverille
