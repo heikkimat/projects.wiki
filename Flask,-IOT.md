@@ -2,7 +2,7 @@
 
 [REST API With Flask & SQL Alchemy](https://www.youtube.com/watch?v=PTZiDnuC86g)
 
-* Luo tieto(kanta)malli IOT-datalle
+* Tieto(kanta)malli IOT-datalle
 `class TempHum(db.Model):`
 
 * Flask-koodiin REST API käsittelemään sensoridata ja tallentamaan se tietokantaan
