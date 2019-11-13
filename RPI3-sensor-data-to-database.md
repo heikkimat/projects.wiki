@@ -8,17 +8,17 @@ sqlite3 sensorsData.db
 
 sqlite> BEGIN;
 
-sqlite> CREATE TABLE DHT_data (timestamp DATETIME,  temp NUMERIC, hum NUMERIC);
+sqlite> CREATE TABLE litre_data (timestamp DATETIME,  litres NUMERIC);
 
 sqlite> COMMIT;
 
 sqlite> .table
 
-DHT_data
+> litre_data 
 
 sqlite> .quit
 
-Python
+>  <Python>
 > 
 >  import sqlite3 as lite
 >
@@ -30,10 +30,10 @@ Python
 >
 >    cur = con.cursor() 
 >
->    cur.execute("INSERT INTO DHT_data VALUES(datetime('now'), 20.5, 30)")
+>    cur.execute("INSERT INTO litre_data VALUES(datetime('now'), 0.2)")
 >
->    cur.execute("INSERT INTO DHT_data VALUES(datetime('now'), 25.8, 40)")
+>    cur.execute("INSERT INTO litre_data VALUES(datetime('now'), 0.3)")
 >
->    cur.execute("INSERT INTO DHT_data VALUES(datetime('now'), 30.3, 50)")
+>    cur.execute("INSERT INTO litre_data VALUES(datetime('now'), 1.1)")
 
-sqlite> SELECT * FROM DHT_DATA;
+sqlite> SELECT * FROM litre_data;
