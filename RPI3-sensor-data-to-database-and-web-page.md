@@ -1,4 +1,4 @@
-# Database
+## Database
 
 sudo apt-get install sqlite3
 
@@ -40,12 +40,12 @@ sqlite> .quit
 
 sqlite> SELECT * FROM litre_data;
 
-#Data logger
+## Data logger
 
 Python code to read sensor and send data to server
 
-#Server API
+## Server API
 Flask code to write/read data to/from db.
 
-#Web front end
+## Web front end
 HTML/JS code to show sensor data in browser.
