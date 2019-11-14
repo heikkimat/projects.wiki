@@ -1,10 +1,12 @@
+# Database
+
 sudo apt-get install sqlite3
 
-mkdir Sensors_Database
+mkdir sensorsDb
 
-cd Sensors_Database
+cd sensorsDb
 
-sqlite3 sensorsData.db
+sqlite3 sensors.db
 
 sqlite> BEGIN;
 
@@ -24,7 +26,7 @@ sqlite> .quit
 >
 >  import sys
 >
->  con = lite.connect('sensorsData.db')
+>  con = lite.connect('sensors.db')
 >
 >  with con:
 >
@@ -37,3 +39,13 @@ sqlite> .quit
 >    cur.execute("INSERT INTO litre_data VALUES(datetime('now'), 1.1)")
 
 sqlite> SELECT * FROM litre_data;
+
+#Data logger
+
+Python code to read sensor and send data to server
+
+#Server API
+Flask code to write/read data to/from db.
+
+#Web front end
+HTML/JS code to show sensor data in browser.
