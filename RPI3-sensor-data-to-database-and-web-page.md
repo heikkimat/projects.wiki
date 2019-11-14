@@ -8,17 +8,13 @@ cd sensorsDb
 
 sqlite3 sensors.db
 
-sqlite> BEGIN;
-
 sqlite> CREATE TABLE litre_data (timestamp DATETIME,  litres NUMERIC);
-
-sqlite> COMMIT;
 
 sqlite> .table
 
 > litre_data 
 
-sqlite> .quit
+sqlite> .exit
 
   <Python>
 > 
@@ -37,6 +33,8 @@ sqlite> .quit
 >    cur.execute("INSERT INTO litre_data VALUES(datetime('now'), 0.3)")
 >
 >    cur.execute("INSERT INTO litre_data VALUES(datetime('now'), 1.1)")
+
+sqlite3 sensors.db
 
 sqlite> SELECT * FROM litre_data;
 
