@@ -16,7 +16,7 @@ sqlite> .table
 
 sqlite> .exit
 
-  <Python>
+  Python:
 > 
 >  import sqlite3 as lite
 >
