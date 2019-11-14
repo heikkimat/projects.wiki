@@ -39,7 +39,9 @@ sqlite3 sensors.db
 sqlite> SELECT * FROM litre_data;
 
 > 2019-11-14 09:15:25|0.2
+>
 > 2019-11-14 09:15:25|0.3
+>
 > 2019-11-14 09:15:25|1.1
 
 ## Data logger
