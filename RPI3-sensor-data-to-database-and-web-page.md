@@ -20,7 +20,7 @@ sqlite> .table
 
 sqlite> .quit
 
->  <Python>
+  <Python>
 > 
 >  import sqlite3 as lite
 >
